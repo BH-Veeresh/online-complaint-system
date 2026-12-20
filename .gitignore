@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# Uploaded runtime files
+uploads/
+backend/uploads/
+
+# Local secrets / machine-specific config
+backend/src/main/resources/application-local.properties
+.env.local
+frontend/.env.local
+
+# IDE & OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

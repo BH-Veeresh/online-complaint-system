@@ -1,0 +1,259 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 6300 >>
+stream
+0.059 0.161 0.259 rg
+48 713.89 499.28 76 re f
+0.961 0.620 0.043 rg
+48 785.89 499.28 4 re f
+1 1 1 rg
+BT /F2 15.2 Tf 66 757.89 Td (Online Complaint Management System for Gram Panchayat) Tj ET
+0.859 0.918 0.996 rg
+BT /F1 10 Tf 66 735.89 Td (GramSeva Portal - Complete Technology Stack, Database Schema & End-to-End Workflow) Tj ET
+0.118 0.227 0.541 rg
+BT /F2 13.5 Tf 48 687.89 Td (1. Technologies Used) Tj ET
+0.886 0.910 0.941 RG 1.2 w
+48 681.89 m 547.28 681.89 l S
+0.059 0.161 0.259 rg
+BT /F2 11 Tf 48 661.89 Td (A. Frontend Stack \(React + Vite + Tailwind CSS\)) Tj ET
+0.114 0.306 0.847 rg
+52 648.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 645.89 Td (React & React DOM \(^18.3.1\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 207.6 645.89 Td ( Component-driven UI for Public Portal, Citizen Dashboard, and) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 631.89 Td (Admin Console.) Tj ET
+0.114 0.306 0.847 rg
+52 617.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 614.89 Td (React Router DOM \(^6.28.0\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 202.4 614.89 Td ( Client-side routing and role-protected dashboards) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 600.89 Td (\(ProtectedRoute\).) Tj ET
+0.114 0.306 0.847 rg
+52 586.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 583.89 Td (Tailwind CSS \(^3.4.17\) + PostCSS + Autoprefixer:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 311.6 583.89 Td ( Responsive layout, civic design tokens,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 569.89 Td (skeleton loaders, status badges, and print support.) Tj ET
+0.114 0.306 0.847 rg
+52 555.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 552.89 Td (Axios \(^1.7.9\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 140 552.89 Td ( REST API communication, JWT Bearer interceptor, 401 handling, multipart) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 538.89 Td (photo uploads, and optional standalone mock adapter.) Tj ET
+0.114 0.306 0.847 rg
+52 524.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 521.89 Td (Lucide React \(^0.468.0\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 186.8 521.89 Td ( Consistent vector icons across navigation, KPI cards, and status) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 507.89 Td (timelines.) Tj ET
+0.114 0.306 0.847 rg
+52 493.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 490.89 Td (Vite \(^5.4.21\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 140 490.89 Td ( Fast local development server \(localhost:5173\) with /api proxy to) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 476.89 Td (localhost:8080 and production bundler.) Tj ET
+0.114 0.306 0.847 rg
+52 462.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 459.89 Td (Bilingual i18n Layer:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 171.2 459.89 Td ( Custom LanguageContext for instant English & Kannada UI, categories,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 445.89 Td (statuses, notifications, and Gram Panchayat names.) Tj ET
+0.059 0.161 0.259 rg
+BT /F2 11 Tf 48 424.89 Td (B. Backend & Security Stack \(Java 21 + Spring Boot 4.0.6\)) Tj ET
+0.114 0.306 0.847 rg
+52 411.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 408.89 Td (Spring Boot WebMVC \(4.0.6\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 202.4 408.89 Td ( REST controllers \(/api/auth/**, /api/public/**,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 394.89 Td (/api/citizen/**, /api/admin/**, /api/files/**\), multipart uploads, and validation error) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 380.89 Td (handling.) Tj ET
+0.114 0.306 0.847 rg
+52 366.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 363.89 Td (Spring Data JPA / Hibernate ORM:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 228.4 363.89 Td ( Relational entity mapping, foreign-key associations, and) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 349.89 Td (repository queries.) Tj ET
+0.114 0.306 0.847 rg
+52 335.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 332.89 Td (Spring Security + JWT \(HS256\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 218 332.89 Td ( Stateless API security with BCrypt password hashing and) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 318.89 Td (custom HMAC-SHA256 JWT token authentication.) Tj ET
+0.114 0.306 0.847 rg
+52 304.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 301.89 Td (Role-Based Access Control:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 197.20000000000002 301.89 Td ( Separates ROLE_CITIZEN and ROLE_ADMIN routes plus authenticated) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 287.89 Td (photo access.) Tj ET
+0.114 0.306 0.847 rg
+52 273.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 270.89 Td (Jakarta Validation & Jackson 3:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 223.20000000000002 270.89 Td ( Server-side DTO validation \(@NotBlank, @Email, @Pattern,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 256.89 Td (@Size\) and JSON serialization.) Tj ET
+0.114 0.306 0.847 rg
+52 242.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 239.89 Td (Local File Storage \(./uploads\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 223.20000000000002 239.89 Td ( Stores and serves citizen issue photos and admin resolved) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 225.89 Td (proof photos \(JPG/JPEG/PNG/WEBP, max 5 MB\).) Tj ET
+0.114 0.306 0.847 rg
+52 211.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 208.89 Td (Automated Testing:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 155.60000000000002 208.89 Td ( JUnit, Spring MockMvc, Spring Security Test, and H2 In-Memory DB) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 194.89 Td (\(MODE=MySQL\) in GramPanchayatCmsTests.) Tj ET
+0.059 0.161 0.259 rg
+BT /F2 11 Tf 48 173.89 Td (C. Database Layer \(MySQL 8.0\)) Tj ET
+0.114 0.306 0.847 rg
+52 160.89 3 3 re f
+0.059 0.090 0.165 rg
+BT /F2 10 Tf 62 157.89 Td (MySQL 8.0 \(mysql-connector-j\):) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 218 157.89 Td ( Schema gram_panchayat_cms with 10 normalized tables:) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 143.89 Td (panchayats, citizens, admins, complaint_categories, departments, officials, complaints,) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 10 Tf 62 129.89 Td (complaint_status_history, feedback, and notifications.) Tj ET
+0.886 0.910 0.941 RG 0.6 w 48 38 m 547.28 38 l S
+0.45 0.50 0.58 rg BT /F1 8.5 Tf 48 25 Td (Online Complaint Management System for Gram Panchayat \(GramSeva Portal\)) Tj ET
+0.45 0.50 0.58 rg BT /F1 8.5 Tf 492.28 25 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4394 >>
+stream
+0.118 0.227 0.541 rg
+BT /F2 13.5 Tf 48 783.89 Td (2. End-to-End Project Workflow) Tj ET
+0.886 0.910 0.941 RG 1.2 w
+48 777.89 m 547.28 777.89 l S
+0.937 0.965 1.000 rg
+48 687.39 499.28 74.5 re f
+0.749 0.859 0.996 RG 0.8 w
+48 687.39 499.28 74.5 re S
+0.118 0.227 0.541 rg
+BT /F2 10.5 Tf 60 744.89 Td (Entry & Public Discovery) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 9.8 Tf 60 728.89 Td (User opens GramSeva Portal -> Views Landing Page, Live Database Snapshot, and GP) Tj ET
+BT /F1 9.8 Tf 60 715.39 Td (Performance Rankings \(in English or Kannada\) -> Clicks Track Complaint or selects Citizen /) Tj ET
+BT /F1 9.8 Tf 60 701.89 Td (Admin role.) Tj ET
+0.973 0.980 0.988 rg
+48 466.89 499.28 206.5 re f
+0.796 0.835 0.882 RG 0.8 w
+48 466.89 499.28 206.5 re S
+0.114 0.306 0.847 rg
+48 466.89 3.5 206.5 re f
+0.059 0.161 0.259 rg
+BT /F2 10.5 Tf 60 656.39 Td (A. Citizen Workflow) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.8 Tf 62 639.39 Td (1. Register / Login: Citizens register with their Gram Panchayat Office \(GP-OFF-xxx\),) Tj ET
+BT /F1 9.8 Tf 62 625.89 Td (mobile, email, village, and address. Duplicate accounts are blocked.) Tj ET
+BT /F1 9.8 Tf 62 608.39 Td (2. Submit Complaint: Select Gram Panchayat Office, Category \(Water Supply, Roads, Street) Tj ET
+BT /F1 9.8 Tf 62 594.89 Td (Lights, Drainage, Sanitation, Electricity, Other\), Title, Description, Village & Landmark.) Tj ET
+BT /F1 9.8 Tf 62 577.39 Td (3. Mandatory Supporting Photo: Citizen must upload an issue photograph \(JPG/PNG/WEBP up to) Tj ET
+BT /F1 9.8 Tf 62 563.89 Td (5 MB\) before submission.) Tj ET
+BT /F1 9.8 Tf 62 546.39 Td (4. Auto Complaint ID: Backend generates a unique tracking code \(e.g., GP-2026-0012\) with) Tj ET
+BT /F1 9.8 Tf 62 532.89 Td (initial status SUBMITTED.) Tj ET
+BT /F1 9.8 Tf 62 515.39 Td (5. Track & Notifications: View real-time status updates, unread acceptance/resolution) Tj ET
+BT /F1 9.8 Tf 62 501.89 Td (notifications, official remarks, audit history, and proof photos.) Tj ET
+BT /F1 9.8 Tf 62 484.39 Td (6. Feedback: Once status is RESOLVED, submit a 1-5 star rating and feedback review.) Tj ET
+0.973 0.980 0.988 rg
+48 269.89 499.28 185 re f
+0.796 0.835 0.882 RG 0.8 w
+48 269.89 499.28 185 re S
+0.114 0.306 0.847 rg
+48 269.89 3.5 185 re f
+0.059 0.161 0.259 rg
+BT /F2 10.5 Tf 60 437.89 Td (B. Admin / Village Official Workflow \(Office-Scoped & Sequential\)) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.8 Tf 62 420.89 Td (1. Office-Scoped Access: One official login per Gram Panchayat office; admins only view) Tj ET
+BT /F1 9.8 Tf 62 407.39 Td (and manage complaints registered under their own GP office.) Tj ET
+BT /F1 9.8 Tf 62 389.89 Td (2. Step 1 - Verify Complaint Details: Review description, location, and uploaded photo ->) Tj ET
+BT /F1 9.8 Tf 62 376.39 Td (Verify & Accept \(VERIFIED\) or Reject \(REJECTED\) with remarks. Acceptance automatically) Tj ET
+BT /F1 9.8 Tf 62 362.89 Td (sends an in-app Citizen Notification.) Tj ET
+BT /F1 9.8 Tf 62 345.39 Td (3. Step 2 - Assign Department & Official \(Locked until Step 1\): Route to a Panchayat) Tj ET
+BT /F1 9.8 Tf 62 331.89 Td (department and forward to a responsible official \(ASSIGNED\). Admins can also add) Tj ET
+BT /F1 9.8 Tf 62 318.39 Td (departments and N officials per department.) Tj ET
+BT /F1 9.8 Tf 62 300.89 Td (4. Step 3 - Take Action & Resolve \(Locked until Step 2\): Update progress \(IN_PROGRESS\) or) Tj ET
+BT /F1 9.8 Tf 62 287.39 Td (mark RESOLVED with resolution remarks and a mandatory Result / Resolved Photograph.) Tj ET
+0.973 0.980 0.988 rg
+48 161.89 499.28 96 re f
+0.796 0.835 0.882 RG 0.8 w
+48 161.89 499.28 96 re S
+0.114 0.306 0.847 rg
+48 161.89 3.5 96 re f
+0.059 0.161 0.259 rg
+BT /F2 10.5 Tf 60 240.89 Td (C. Analytics, Reports & Live GP Rankings) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.8 Tf 62 223.89 Td (1. Admin Reports: View category-wise, status-wise, and village-wise complaint statistics) Tj ET
+BT /F1 9.8 Tf 62 210.39 Td (with CSV export and Print-to-PDF support.) Tj ET
+BT /F1 9.8 Tf 62 192.89 Td (2. Gram Panchayat Performance Rankings: Live leaderboard ranking all Gram Panchayat) Tj ET
+BT /F1 9.8 Tf 62 179.39 Td (offices by \(Complaints Solved / Complaints Given\) x 100.) Tj ET
+0.886 0.910 0.941 RG 0.6 w 48 38 m 547.28 38 l S
+0.45 0.50 0.58 rg BT /F1 8.5 Tf 48 25 Td (Online Complaint Management System for Gram Panchayat \(GramSeva Portal\)) Tj ET
+0.45 0.50 0.58 rg BT /F1 8.5 Tf 492.28 25 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000006618 00000 n 
+0000006760 00000 n 
+0000011206 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11348
+%%EOF
